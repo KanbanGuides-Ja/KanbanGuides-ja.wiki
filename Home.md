@@ -1,6 +1,6 @@
 ## 役割について
 
- * 翻訳ガーディアン（管理者）: @tomoharunagasawa
+ * 翻訳ガーディアン（管理者）: [@tomoharunagasawa](https://github.com/tomoharunagasawa)
  * 翻訳者: 
  * 翻訳レビュアー: 
 
