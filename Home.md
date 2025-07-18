@@ -27,11 +27,15 @@
 ## 本家への反映
 
   * 本家への反映は、PRによって翻訳ガーディアンが実施します
-    1. translation/add-ja-languageブランチをmainにマージする（PRにて実施）
-    2. mainを本家にPR
-    3. 本家にて確認およびプレリリース環境へのデプロイ
-    4. プレリリース環境にて確認（たぶん）
-    5. 本家にて本番環境へデプロイ（リリース）
+    1. translation/add-ja-languageを本家にPR
+      ```
+       git add .
+       git commit -m "Add {LANG} translation"
+       git push origin translation/add-{LANG}-language
+      ```
+    2. 本家にて確認およびプレリリース環境へのデプロイ
+    3. プレリリース環境にて確認（たぶん）
+    4. 本家にて本番環境へデプロイ（リリース）
 
 
 
