@@ -18,7 +18,7 @@
 
  * Pull Request:
    * Issueではなく、Pull Request (PR) で提供することもできます
-   * リクエスト先は[ja](https://github.com/tomoharunagasawa/KanbanGuides-ja/tree/ja)ブランチです
+   * リクエスト先は[translation/add-ja-language](https://github.com/tomoharunagasawa/KanbanGuides-ja/tree/translation/add-ja-language)ブランチです
 
 ## プロジェクト状況
 
@@ -27,7 +27,7 @@
 ## 本家への反映
 
   * 本家への反映は、PRによって翻訳ガーディアンが実施します
-    1. jaブランチをmainにマージする（PRにて実施）
+    1. translation/add-ja-languageブランチをmainにマージする（PRにて実施）
     2. mainを本家にPR
     3. 本家にて確認およびプレリリース環境へのデプロイ
     4. プレリリース環境にて確認（たぶん）
