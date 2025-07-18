@@ -10,7 +10,7 @@
 翻訳プロジェクトは、少数にて実施および管理しますが、フィードバックはどなたでも行えます。
 （以下は、現在の案であり、まだ実施を受け付けてはおりません）
  
- * ブランチ: [translation/add-ja-language](https://github.com/tomoharunagasawa/KanbanGuides-ja/tree/ja) （mainではない）
+ * ブランチ: [translation/add-ja-language](https://github.com/tomoharunagasawa/KanbanGuides-ja/tree/translation/add-ja-language) （mainではない）
  * Issues:
    * 誤字脱字、誤訳、読みやすさの改善案をIssueにて起票ください
      * 必ず該当箇所の行のリンクを添えてください
