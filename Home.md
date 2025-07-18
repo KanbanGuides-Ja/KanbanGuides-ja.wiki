@@ -33,10 +33,10 @@
        git commit -m "Add {LANG} translation"
        git push origin translation/add-{LANG}-language
       ```
-      - Go to your fork on GitHub
-      - Click "New Pull Request"
-      - Use title: "Add {Language Name} translation"
-      - Include translation details in description
+         - Go to your fork on GitHub
+         - Click "New Pull Request"
+         - Use title: "Add {Language Name} translation"
+         - Include translation details in description
     2. 本家にて確認およびプレリリース環境へのデプロイ
     3. プレリリース環境にて確認（たぶん）
     4. 本家にて本番環境へデプロイ（リリース）
