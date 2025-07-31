@@ -1,9 +1,14 @@
+## コミュニティケーション(Discord）
+
+ * [Discord](https://discord.com/channels/844471845716754442/1400108305208180826)
+ 
+
 ## フィードバック【一般/翻訳レビュアー】
 
 ### フィードバックの対象
 
 フィードバックをいただきたいのは以下についてです:
- * カンバンガイドの翻訳内容
+ * カンバンガイドの翻訳内容 [done]
  * オープン版カンバンガイドの翻訳内容
  * サイトのUIなどの文言全般
 
@@ -12,13 +17,15 @@
 カンバンガイド2025は、すでに翻訳と翻訳レビュー済みです。
  * **プロダクトション環境**: https://kanbanguides.org/the-kanban-guide/
  * **プレビュー環境**: https://red-pond-0d8225910-preview.centralus.2.azurestaticapps.net/the-kanban-guide/
+  * **PDF版**と**オンライン版**を閲覧可能
+  * オープン版カンバンガイドの元ネタ（フォーク元）
 
 #### オープン版カンバンガイドについて
 
 こちらはLiving Documentです。英語原文も常に変更させる可能性があります。
 
  * 現時点で、翻訳、翻訳レビュアーによる確認済みです。
- * 明らかな誤訳、読みにくさなどご指摘ください。
+ * 明らかな誤訳、読みにくさ、誤記、表記ミスなどご指摘ください。
 
  - **プロダクトション環境**: https://kanbanguides.org/open-guide-to-kanban/
  - **プレビュー環境**: https://red-pond-0d8225910-preview.centralus.2.azurestaticapps.net/open-guide-to-kanban/
@@ -33,8 +40,8 @@ kanbanguides.orgのサイト自体の日本語翻訳も行いました。
 ### フィードバックの対象外
 
  * 翻訳以外のフィードバックは、直接、 kanbanguides.org に**英語で**お願いします。
-  - [Discussion](https://github.com/KanbanGuides/KanbanGuides/discussions)
-  - [Issues](https://github.com/KanbanGuides/KanbanGuides/issues)
+   - [Discussion](https://github.com/KanbanGuides/KanbanGuides/discussions)
+   - [Issues](https://github.com/KanbanGuides/KanbanGuides/issues)
 
 ### サイト情報
 
@@ -47,8 +54,8 @@ kanbanguides.orgのサイト自体の日本語翻訳も行いました。
 
 フィードバックは、GitHub上で行ってください。ただし、日本語翻訳用にフォークしたリポジトリに対して行ってください。
  * リポジトリ: https://github.com/tomoharunagasawa/KanbanGuides-ja/
-  * [Issues](https://github.com/tomoharunagasawa/KanbanGuides-ja/issues)
-  * [Project](https://github.com/users/tomoharunagasawa/projects/7)
+   - [Issues](https://github.com/tomoharunagasawa/KanbanGuides-ja/issues)
+   - [Project](https://github.com/users/tomoharunagasawa/projects/7)
 
 ### Issueの発行
 
@@ -78,8 +85,10 @@ kanbanguides.orgのサイト自体の日本語翻訳も行いました。
 ガイド本文のフィードバックでは、指摘箇所を行のURLを説明に加えてください。
 **ブランチは、「translation/add-ja-language」です**
 
- * オープン版カンバンガイド（Open Guide to Kanban）のファイル（Markdown）: https://github.com/tomoharunagasawa/KanbanGuides-ja/blob/translation/add-ja-language/site/content/open-guide-to-kanban/2025.7/index.ja.md
- * カンバンガイド2025のファイル（Markdown）: https://github.com/tomoharunagasawa/KanbanGuides-ja/blob/translation/add-ja-language/site/content/the-kanban-guide/2025.5/index.ja.md
+ * オープン版カンバンガイド（Open Guide to Kanban）のファイル（Markdown）:    
+    https://github.com/tomoharunagasawa/KanbanGuides-ja/blob/translation/add-ja-language/site/content/open-guide-to-kanban/2025.7/index.ja.md
+ * カンバンガイド2025のファイル（Markdown）:    
+    https://github.com/tomoharunagasawa/KanbanGuides-ja/blob/translation/add-ja-language/site/content/the-kanban-guide/2025.5/index.ja.md
 
 #### サイトUIなどへのフィードバック
 
